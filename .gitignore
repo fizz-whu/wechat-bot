@@ -1,0 +1,5 @@
+node_modules/
+wechaty.memory.json
+wechaty.memory-card.json
+*.log
+.DS_Store
